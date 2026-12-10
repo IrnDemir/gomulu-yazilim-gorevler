@@ -1,0 +1,1 @@
+# gomulu-yazilim-gorevler
